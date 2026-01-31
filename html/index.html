@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <h1>Index</h1>
+        <p></p>
+        <a href="./html/table.html">table</a>
+        <p></p>
+        <a href="./html/measures.html">measures</a>
+    </center>
+
+    <script>
+
+
+        const people = [
+            { name: "Иван", age: 25 },
+            { name: "Мария", age: 8 },
+            { name: "Петр", age: 45 },
+            { name: "Ольга", age: 17 },
+            { name: "Сергей", age: 32 },
+            { name: "Елена", age: 68 },
+            { name: "Дмитрий", age: 5 }
+        ];
+
+        console.log(people);
+
+        people.push({ name: "Igor", age: 46 });
+        console.log(people);
+
+        const person = {
+            name: "Иван", age: 30,
+            name: "Иван",
+            age: 30,
+            city: "Москва"
+        };
+
+        people.push(person);
+        console.log(people);
+
+
+    </script>
+
+</body>
+
+</html>
